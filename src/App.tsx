@@ -5,6 +5,7 @@ import { Footer } from './components/Footer';
 import { GallerySection } from './components/GallerySection';
 import { Header } from './components/Header';
 import { HeroSection } from './components/HeroSection';
+import { PriceListSection } from './components/PriceListSection';
 import { ServicesSection } from './components/ServicesSection';
 import { SpecialtiesBand } from './components/SpecialtiesBand';
 import { NAV_ITEMS } from './data/siteData';
@@ -49,6 +50,7 @@ export default function App() {
         <AboutSection />
         <GallerySection />
         <SpecialtiesBand />
+        <PriceListSection />
         <BookingBanner />
       </main>
       <Footer />

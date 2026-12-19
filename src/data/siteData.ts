@@ -56,7 +56,7 @@ export const NAV_ITEMS: NavItem[] = [
   { id: 'servicos', label: 'Serviços', href: '#servicos' },
   { id: 'sobre', label: 'Sobre', href: '#sobre' },
   { id: 'galeria', label: 'Galeria', href: '#galeria' },
-  { id: 'especialidades', label: 'Especialidades', href: '#especialidades' },
+  { id: 'precario', label: 'Preçário', href: '#precario' },
   { id: 'contato', label: 'Contato', href: '#contato' },
 ];
 
